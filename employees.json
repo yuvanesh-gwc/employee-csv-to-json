@@ -1,0 +1,67 @@
+[
+    {
+        "emp_id": "E101",
+        "name": "Arun Kumar",
+        "role": "Developer"
+    },
+    {
+        "emp_id": "E104",
+        "name": "Karthik R",
+        "role": "Developer"
+    },
+    {
+        "emp_id": "E105",
+        "name": "Sara Lee",
+        "role": "Designer"
+    },
+    {
+        "emp_id": "E107",
+        "name": "Divya M",
+        "role": "Tester"
+    },
+    {
+        "emp_id": "E108",
+        "name": "Vijay P",
+        "role": "Manager"
+    },
+    {
+        "emp_id": "E109",
+        "name": "Suresh B",
+        "role": "Developer"
+    },
+    {
+        "emp_id": "E110",
+        "name": "Priya D",
+        "role": "Analyst"
+    },
+    {
+        "emp_id": "E112",
+        "name": "Lakshmi N",
+        "role": "HR"
+    },
+    {
+        "emp_id": "E114",
+        "name": "Deepa V",
+        "role": "Designer"
+    },
+    {
+        "emp_id": "E115",
+        "name": "Naveen T",
+        "role": "Tester"
+    },
+    {
+        "emp_id": "E116",
+        "name": "Harini G",
+        "role": "Developer"
+    },
+    {
+        "emp_id": "E117",
+        "name": "Gokul A",
+        "role": "Manager"
+    },
+    {
+        "emp_id": "E118",
+        "name": "Sneha J",
+        "role": "Analyst"
+    }
+]
